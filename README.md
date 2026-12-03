@@ -4,10 +4,10 @@ My solutions to 500+ hand-picked LeetCode and DSA interview problems, **organize
 The goal is to learn the pattern behind each problem, so I can solve ones I've never seen before.
 
 ![Solved](https://img.shields.io/badge/Solved-0%2F507-blue)
-![Language](https://img.shields.io/badge/Language-Python-informational)
+![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?logo=cplusplus)
 ![LeetCode](https://img.shields.io/badge/Platform-LeetCode-orange)
 
-> Update the **Solved** badge and the progress table as you go. Change `Python` above to your language.
+> Update the **Solved** badge and the progress table as you go.
 
 ---
 
@@ -51,22 +51,22 @@ The number in the file name matches the problem number in the list below.
 dsa-patterns-500/
 ├── 01-arrays/
 │   ├── two-pointers/
-│   │   ├── 001-two-sum.py
-│   │   ├── 002-three-sum.py
+│   │   ├── 001-two-sum.cpp
+│   │   ├── 002-three-sum.cpp
 │   │   └── ...
 │   ├── sliding-window/
-│   │   ├── 011-longest-substring-without-repeating-characters.py
-│   │   ├── 012-maximum-sum-subarray-of-size-k.py
+│   │   ├── 011-longest-substring-without-repeating-characters.cpp
+│   │   ├── 012-maximum-sum-subarray-of-size-k.cpp
 │   │   └── ...
 │   └── ...
 ├── 02-strings/
 │   ├── string-manipulation-and-hashing/
-│   │   ├── 051-valid-anagram.py
-│   │   ├── 052-group-anagrams.py
+│   │   ├── 051-valid-anagram.cpp
+│   │   ├── 052-group-anagrams.cpp
 │   │   └── ...
 │   ├── sliding-window-on-strings/
-│   │   ├── 063-longest-repeating-character-replacement.py
-│   │   ├── 064-minimum-window-substring.py
+│   │   ├── 063-longest-repeating-character-replacement.cpp
+│   │   ├── 064-minimum-window-substring.cpp
 │   │   └── ...
 │   └── ...
 ├── ...
@@ -85,32 +85,43 @@ dsa-patterns-500/
 
 Start every solution file with a short header so future-you can revise quickly:
 
-```python
-"""
-Problem   : 011. Longest Substring Without Repeating Characters
-LeetCode  : https://leetcode.com/problems/longest-substring-without-repeating-characters/
-Difficulty: Medium
-Pattern   : Sliding Window
+```cpp
+/*
+ * Problem   : 011. Longest Substring Without Repeating Characters
+ * LeetCode  : https://leetcode.com/problems/longest-substring-without-repeating-characters/
+ * Difficulty: Medium
+ * Pattern   : Sliding Window
+ *
+ * Approach:
+ *   Keep a window [left, right] with no repeated characters and store the
+ *   last index where each character was seen. If s[right] was already seen
+ *   inside the window, move left just past that position.
+ *
+ * Time : O(n)
+ * Space: O(1)  (fixed array of 256 entries)
+ */
 
-Approach:
-  Keep a window [left, right] with no repeated chars. Store each char's last index.
-  If s[right] was seen inside the window, jump left past it.
+class Solution {
+public:
+    int lengthOfLongestSubstring(string s) {
+        vector<int> lastSeen(256, -1);
+        int left = 0, best = 0;
 
-Time : O(n)
-Space: O(min(n, alphabet))
-"""
-
-class Solution:
-    def lengthOfLongestSubstring(self, s: str) -> int:
-        last_seen = {}
-        left = best = 0
-        for right, ch in enumerate(s):
-            if ch in last_seen and last_seen[ch] >= left:
-                left = last_seen[ch] + 1
-            last_seen[ch] = right
-            best = max(best, right - left + 1)
-        return best
+        for (int right = 0; right < (int)s.size(); ++right) {
+            unsigned char ch = s[right];
+            if (lastSeen[ch] >= left) {
+                left = lastSeen[ch] + 1;
+            }
+            lastSeen[ch] = right;
+            best = max(best, right - left + 1);
+        }
+        return best;
+    }
+};
 ```
+
+> **Tip:** LeetCode already includes the standard headers and `using namespace std;`.
+> To compile a solution on your own machine, add `#include <bits/stdc++.h>` and `using namespace std;` at the top, plus a small `main()` to test it.
 
 ---
 
@@ -118,7 +129,7 @@ class Solution:
 
 Legend: 🟢 Easy · 🟡 Medium · 🔴 Hard · ✅ Solved · 🔁 Revisit
 
-When you solve a problem, replace `—` in the **Solution** column with a link to your file, e.g. `[Python](01-arrays/two-pointers/001-two-sum.py)`, and mark the **Status** column.
+When you solve a problem, replace `—` in the **Solution** column with a link to your file, e.g. `[C++](01-arrays/two-pointers/001-two-sum.cpp)`, and mark the **Status** column.
 
 ### 01. Arrays
 
