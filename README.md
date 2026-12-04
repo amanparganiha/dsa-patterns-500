@@ -1167,3 +1167,15 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 4. Name the pattern before writing any code.
 
 > *Master the patterns, not just the problems.*
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->
