@@ -1174,6 +1174,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0018-4sum) |
 ## Hash Table
@@ -1183,6 +1184,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0018-4sum) |
 ## Sorting
@@ -1190,4 +1192,8 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 | ------- |
 | [0015-3sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0018-4sum) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
