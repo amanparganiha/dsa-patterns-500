@@ -1177,6 +1177,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 | [0011-container-with-most-water](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0018-4sum) |
+| [0042-trapping-rain-water](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0042-trapping-rain-water) |
 ## Hash Table
 |  |
 | ------- |
@@ -1187,6 +1188,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 | [0011-container-with-most-water](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0018-4sum) |
+| [0042-trapping-rain-water](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0042-trapping-rain-water) |
 ## Sorting
 |  |
 | ------- |
@@ -1196,4 +1198,16 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0011-container-with-most-water) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0042-trapping-rain-water) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
