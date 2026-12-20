@@ -1181,6 +1181,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 | [0075-sort-colors](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0075-sort-colors) |
 | [0209-minimum-size-subarray-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0283-move-zeroes) |
+| [0977-squares-of-a-sorted-array](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -1194,12 +1195,14 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 | [0042-trapping-rain-water](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0283-move-zeroes) |
+| [0977-squares-of-a-sorted-array](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0075-sort-colors) |
+| [0977-squares-of-a-sorted-array](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
 |  |
 | ------- |
