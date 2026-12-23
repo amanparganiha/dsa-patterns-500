@@ -1181,11 +1181,13 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 | [0075-sort-colors](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0075-sort-colors) |
 | [0209-minimum-size-subarray-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0283-move-zeroes) |
+| [0904-fruit-into-baskets](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0001-two-sum) |
+| [0904-fruit-into-baskets](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0904-fruit-into-baskets) |
 ## Two Pointers
 |  |
 | ------- |
@@ -1235,6 +1237,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0209-minimum-size-subarray-sum) |
+| [0904-fruit-into-baskets](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0904-fruit-into-baskets) |
 ## Prefix Sum
 |  |
 | ------- |
