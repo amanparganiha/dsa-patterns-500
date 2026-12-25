@@ -1183,6 +1183,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 | [0283-move-zeroes](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0283-move-zeroes) |
 | [0904-fruit-into-baskets](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0977-squares-of-a-sorted-array) |
+| [1004-max-consecutive-ones-iii](https://github.com/amanparganiha/dsa-patterns-500/tree/master/1004-max-consecutive-ones-iii) |
 ## Hash Table
 |  |
 | ------- |
@@ -1234,16 +1235,19 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0209-minimum-size-subarray-sum) |
+| [1004-max-consecutive-ones-iii](https://github.com/amanparganiha/dsa-patterns-500/tree/master/1004-max-consecutive-ones-iii) |
 ## Sliding Window
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0209-minimum-size-subarray-sum) |
 | [0904-fruit-into-baskets](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0904-fruit-into-baskets) |
+| [1004-max-consecutive-ones-iii](https://github.com/amanparganiha/dsa-patterns-500/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0209-minimum-size-subarray-sum) |
+| [1004-max-consecutive-ones-iii](https://github.com/amanparganiha/dsa-patterns-500/tree/master/1004-max-consecutive-ones-iii) |
 ## String
 |  |
 | ------- |
