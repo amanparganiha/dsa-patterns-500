@@ -1189,6 +1189,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 | ------- |
 | [0001-two-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0001-two-sum) |
 | [0076-minimum-window-substring](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0076-minimum-window-substring) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0904-fruit-into-baskets) |
 ## Two Pointers
@@ -1243,6 +1244,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 | ------- |
 | [0076-minimum-window-substring](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0209-minimum-size-subarray-sum) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/amanparganiha/dsa-patterns-500/tree/master/1004-max-consecutive-ones-iii) |
@@ -1255,5 +1257,6 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0076-minimum-window-substring) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
