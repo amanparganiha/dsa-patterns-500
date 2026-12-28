@@ -1188,6 +1188,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0001-two-sum) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0076-minimum-window-substring) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0567-permutation-in-string) |
@@ -1242,6 +1243,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 ## Sliding Window
 |  |
 | ------- |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0209-minimum-size-subarray-sum) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -1256,6 +1258,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 ## String
 |  |
 | ------- |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0076-minimum-window-substring) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0567-permutation-in-string) |
