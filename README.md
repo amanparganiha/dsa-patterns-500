@@ -1181,6 +1181,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 | [0075-sort-colors](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0075-sort-colors) |
 | [0209-minimum-size-subarray-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0283-move-zeroes) |
+| [0560-subarray-sum-equals-k](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0977-squares-of-a-sorted-array) |
@@ -1192,6 +1193,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 | [0030-substring-with-concatenation-of-all-words](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0076-minimum-window-substring) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0560-subarray-sum-equals-k](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0904-fruit-into-baskets) |
 ## Two Pointers
@@ -1257,6 +1259,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0209-minimum-size-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/amanparganiha/dsa-patterns-500/tree/master/1004-max-consecutive-ones-iii) |
 ## String
