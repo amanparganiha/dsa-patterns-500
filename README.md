@@ -1181,6 +1181,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 | [0075-sort-colors](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0075-sort-colors) |
 | [0209-minimum-size-subarray-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0904-fruit-into-baskets) |
@@ -1259,6 +1260,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0209-minimum-size-subarray-sum) |
+| [0303-range-sum-query-immutable](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/amanparganiha/dsa-patterns-500/tree/master/1004-max-consecutive-ones-iii) |
@@ -1269,4 +1271,8 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 | [0076-minimum-window-substring](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0076-minimum-window-substring) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0567-permutation-in-string) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
