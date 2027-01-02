@@ -1179,6 +1179,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 | [0018-4sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0018-4sum) |
 | [0042-trapping-rain-water](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0075-sort-colors) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0152-maximum-product-subarray) |
 | [0209-minimum-size-subarray-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0238-product-of-array-except-self) |
@@ -1224,10 +1225,12 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0011-container-with-most-water) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0042-trapping-rain-water) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0152-maximum-product-subarray) |
 ## Stack
 |  |
