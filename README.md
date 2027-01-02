@@ -1179,6 +1179,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 | [0018-4sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0018-4sum) |
 | [0042-trapping-rain-water](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0075-sort-colors) |
+| [0152-maximum-product-subarray](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0152-maximum-product-subarray) |
 | [0209-minimum-size-subarray-sum](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0283-move-zeroes) |
@@ -1227,6 +1228,7 @@ When you solve a problem, replace `—` in the **Solution** column with a link t
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0042-trapping-rain-water) |
+| [0152-maximum-product-subarray](https://github.com/amanparganiha/dsa-patterns-500/tree/master/0152-maximum-product-subarray) |
 ## Stack
 |  |
 | ------- |
